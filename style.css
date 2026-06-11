@@ -1,0 +1,62 @@
+h1{
+    color:#cc0000;
+    font-family: "Google Sans Flex", sans-serif;
+    outline: 1px;
+}
+
+body{
+  background-color: #ffd6d6;
+  color: #ffedd6;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+}
+
+#gameboard {
+  width: 500px;
+  height: 500px;
+  margin: 0 auto;
+  background-color: #ff5757;
+  border: 5px solid #ffd6d6;
+  border-radius: 15px;
+
+  display: grid;
+  grid-template: repeat(3, 1fr)/repeat(3, 1fr);
+}
+
+.game-cell {
+  border: 5px solid #ffd6d6;
+  border-radius: 0px;
+  font-size: 80px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  cursor: pointer;
+}
+
+.winning-cell {
+  background-color: #570909;
+  color: #ffedd6;
+}
+
+#restartbutton{
+  background-color: #ffedd6;
+  color: #8e2d2d;
+  border: 5px solid #ffedd6;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+}
+.google-sans-flex-uniquifier {
+  font-family: "Google Sans Flex", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "wdth" 100,
+    "GRAD" 0,
+    "ROND" 0;
+}
